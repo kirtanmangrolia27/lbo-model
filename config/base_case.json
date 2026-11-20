@@ -1,0 +1,25 @@
+{
+  "company": "Illustrative TargetCo (industrial services)",
+  "ltm_revenue": 1000.0,
+  "ltm_ebitda_margin": 0.20,
+  "entry_multiple": 10.0,
+  "existing_net_debt": 0.0,
+  "years": 5,
+  "revenue_growth": [0.06, 0.06, 0.05, 0.05, 0.04],
+  "ebitda_margin": [0.205, 0.21, 0.215, 0.22, 0.22],
+  "da_pct_revenue": 0.03,
+  "capex_pct_revenue": 0.035,
+  "nwc_pct_revenue": 0.10,
+  "tax_rate": 0.25,
+  "minimum_cash": 25.0,
+  "transaction_fee_pct_ev": 0.02,
+  "financing_fee_pct_debt": 0.025,
+  "financing_fee_amort_years": 5,
+  "cash_interest_rate": 0.03,
+  "revolver": {"commitment": 150.0, "rate": 0.075, "undrawn_fee": 0.005},
+  "tranches": [
+    {"name": "Term Loan B", "ebitda_multiple": 4.0, "rate": 0.085, "amort_pct": 0.01, "prepayable": true},
+    {"name": "Senior Notes", "ebitda_multiple": 1.5, "rate": 0.095, "amort_pct": 0.0, "prepayable": false}
+  ],
+  "exit_multiple": 10.0
+}
